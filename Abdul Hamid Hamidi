@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thames Luxury Flooring</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Roboto&display=swap" rel="stylesheet">
+    <style>
+        /* Global Styles */
+        body {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            background-color: #fdfaf6;
+            color: #333;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* Header */
+        header {
+            background-color: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            padding: 40px 20px;
+            position: relative;
+        }
+
+        header h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 3em;
+            margin: 0;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            margin: 0 20px;
+            font-weight: bold;
+            font-size: 1.1em;
+            transition: color 0.3s;
+        }
+
+        nav a:hover {
+            color: #d4af37; /* Gold accent for luxury */
+        }
+
+        /* Sections */
+        section {
+            max-width: 1000px;
+            margin: 60px auto;
+            padding: 40px 20px;
+        }
+
+        h2 {
+            text-align: center;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2em;
+            color: #1a1a1a;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: #d4af37;
+            margin: 15px auto 0;
+        }
+
+        .about, .services, .contact {
+            background-color: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+        }
+
+        .services .service-item {
+            margin-bottom: 30px;
+        }
+
+        .services h3 {
+            font-family: 'Playfair Display', serif;
+            color: #1a1a1a;
+            margin-bottom: 10px;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #1a1a1a;
+            color: #fff;
+            text-align: center;
+            padding: 25px 0;
+            margin-top: 60px;
+            font-size: 0.9em;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 2.2em;
+            }
+            nav a {
+                display: block;
+                margin: 10px 0;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Thames Luxury Flooring</h1>
+        <nav>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about" class="about">
+        <h2>About Us</h2>
+        <p>At <strong>Thames Luxury Flooring</strong>, we specialize in delivering the finest flooring solutions for discerning clients. Our collection features premium hardwood, elegant laminates, and designer vinyl, all crafted with exceptional attention to detail. Every floor is designed to combine beauty, durability, and sophistication, elevating the ambiance of any home or business.</p>
+    </section>
+
+    <section id="services" class="services">
+        <h2>Our Services</h2>
+        <div class="service-item">
+            <h3>Premium Hardwood Flooring</h3>
+            <p>Hand-selected hardwoods with flawless finishes, offering timeless elegance and superior longevity.</p>
+        </div>
+        <div class="service-item">
+            <h3>Designer Laminates & Vinyl</h3>
+            <p>Stylish, high-quality flooring solutions that blend luxury and practicality for modern interiors.</p>
+        </div>
+        <div class="service-item">
+            <h3>Custom Installation</h3>
+            <p>Professional installation ensuring every detail is perfect, creating a seamless and refined look.</p>
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <h2>Contact Us</h2>
+        <p><strong>Phone:</strong> 07438194055</p>
+        <p><strong>Email:</strong> Hamid1378gulbahari@gmail.com</p>
+    </section>
+
+    <footer>
+        <p>© 2026 Thames Luxury Flooring. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
